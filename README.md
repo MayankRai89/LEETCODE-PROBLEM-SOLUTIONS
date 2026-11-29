@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0179-largest-number](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0189-rotate-array) |
+| [0238-product-of-array-except-self](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0238-product-of-array-except-self) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1352-product-of-the-last-k-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3483-unique-3-digit-even-numbers) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0238-product-of-array-except-self) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1352-product-of-the-last-k-numbers) |
 | [3903-smallest-stable-index-i](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3903-smallest-stable-index-i) |
 ## Dynamic Programming
