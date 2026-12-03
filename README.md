@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0238-product-of-array-except-self) |
+| [0380-insert-delete-getrandom-o1](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0380-insert-delete-getrandom-o1) |
 | [1202-smallest-string-with-swaps](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1352-product-of-the-last-k-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3483-unique-3-digit-even-numbers) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0380-insert-delete-getrandom-o1) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1352-product-of-the-last-k-numbers) |
 | [3870-count-commas-in-range](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3870-count-commas-in-range) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0049-group-anagrams](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0049-group-anagrams) |
+| [0380-insert-delete-getrandom-o1](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0380-insert-delete-getrandom-o1) |
 | [1202-smallest-string-with-swaps](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1202-smallest-string-with-swaps) |
 | [3483-unique-3-digit-even-numbers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3483-unique-3-digit-even-numbers) |
 | [3934-smallest-unique-subarray](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3934-smallest-unique-subarray) |
@@ -184,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0380-insert-delete-getrandom-o1) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -209,4 +213,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1202-smallest-string-with-swaps) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
