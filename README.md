@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0094-binary-tree-inorder-traversal) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0179-largest-number) |
 | [1202-smallest-string-with-swaps](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sliding Window
 |  |
 | ------- |
@@ -217,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0380-insert-delete-getrandom-o1) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
