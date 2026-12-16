@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0189-rotate-array) |
@@ -247,4 +249,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/MayankRai89/LEETCODE-PROBLEM-SOLUTIONS/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
